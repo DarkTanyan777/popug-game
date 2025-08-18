@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #347aeb;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    overflow: hidden;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: calc(100vh - 120px);
+    padding-bottom: 30px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    width: 100%;
+}
+
+
+.hidden{
+    display: none;
+}
+.title-cont{
+    height: 40px;
+    display: flex;
+    justify-content: center;
+}
+/* попуг */
+.ring{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    margin-bottom: 30px;
+    position: relative;
+    cursor: pointer;
+}
+.button-click {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+.popug{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+/* текст */
+.text{
+    color: white;
+    font-size: 30px;
+    font-family: "Kantumruy Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+.title{
+    color: white;
+    font-size: 35px;
+    font-family: "Kantumruy Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    
+}
+
+/* монетка */
+.coin {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    bottom: 10px;
+    left: 0;
+    transform: translateX(-50%);
+    transition: bottom 0.5s ease-out;
+}
+.money {
+    width: 100%;
+    height: 100%;
+}
+
+/* профиль */
+
+.profile{
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.profileImg{
+    width: 50px;
+    height: 50px;
+}
+/* заново */
+.button-restart{
+    width: 130px;
+    height: 70px;
+    border-radius: 30px;
+    border: 3px white solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* модалка */
+
+.modal-window{
+    position: fixed;
+    top: 25%;
+    left: 25%;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    background-color: #34d0eb;
+    border-radius: 30px;
+    z-index: 999;
+
+}
+.modal-window__inf{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+}
+.profile-text{
+    padding-top: 30px;
+}
+.container-treashure{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.treashure{
+    height: 120px;
+    width: 100px;
+    border: 2px solid white;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.treashure-img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 5px;
+}
+.treashure-text{
+    font-size: 20px;
+    text-align: center;
+
+}
+@media(max-width: 756px){
+    .close-img{
+        width: 40px;
+        height: 40px;
+    }
+    .profile-text{
+        font-size: 25px;
+    }
+    .record-points{
+        font-size: 22px;
+    }
+    .treashure-title{
+        font-size: 25px;
+    }
+    .modal-window{
+        width: 80%;
+        height: 80%;
+        top: 10%;
+        left: 10%;
+    }
+}
